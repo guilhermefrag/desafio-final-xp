@@ -14,7 +14,8 @@
       "Bash(curl -s -o /dev/null -w \"%{http_code}\" -X DELETE http://localhost:8080/clientes/2)",
       "Bash(curl -s http://localhost:8080/clientes/999)",
       "Bash(pkill -f \"spring-boot:run\")",
-      "Bash(pkill -f \"desafioFinal\")"
+      "Bash(pkill -f \"desafioFinal\")",
+      "Bash(./mvnw test *)"
     ]
   }
 }
