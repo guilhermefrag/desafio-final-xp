@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./mvnw compile *)",
+      "Bash(./mvnw spring-boot:run)",
+      "Bash(curl -s http://localhost:8080/clientes/contar)",
+      "Bash(curl -s -X POST http://localhost:8080/clientes -H 'Content-Type: application/json' -d '{\"nome\":\"João Silva\",\"email\":\"joao@email.com\",\"telefone\":\"11999999999\"}')",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s -X POST http://localhost:8080/clientes -H 'Content-Type: application/json' -d '{\"nome\":\"Maria Oliveira\",\"email\":\"maria@email.com\",\"telefone\":\"11988888888\"}')",
+      "Bash(curl -s http://localhost:8080/clientes)",
+      "Bash(curl -s \"http://localhost:8080/clientes/buscar?nome=jo\")",
+      "Bash(curl -s http://localhost:8080/clientes/1)",
+      "Bash(curl -s -X PUT http://localhost:8080/clientes/1 -H 'Content-Type: application/json' -d '{\"nome\":\"João Santos\",\"email\":\"joao.santos@email.com\",\"telefone\":\"11977777777\"}')",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" -X DELETE http://localhost:8080/clientes/2)",
+      "Bash(curl -s http://localhost:8080/clientes/999)",
+      "Bash(pkill -f \"spring-boot:run\")",
+      "Bash(pkill -f \"desafioFinal\")"
+    ]
+  }
+}
